@@ -25,7 +25,7 @@ const thumb = (url: string, w: number) => (url.startsWith('/api/image/') ? `${ur
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex" />
+    <meta name="robots" content="noindex, nofollow" />
     <title>{ok ? `Verifikasi Alumni — ${alumni!.nama}` : 'Verifikasi Alumni'} — SMKS NU Darul Hikam</title>
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-v1.png" />
     <FontHead />
